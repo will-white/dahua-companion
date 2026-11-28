@@ -7,7 +7,7 @@ toolchain go1.27.3
 require (
 	github.com/cenkalti/backoff/v7 v7.0.1
 	github.com/eclipse/paho.mqtt.golang v1.5.1
-	github.com/icholy/digest v1.2.0
+	github.com/icholy/digest v1.2.1
 	github.com/joho/godotenv v1.5.1
 	github.com/kelseyhightower/envconfig v1.4.0
 	github.com/mochi-mqtt/server/v2 v2.7.9
