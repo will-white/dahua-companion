@@ -2,7 +2,7 @@ module dahua_companion
 
 go 1.26.0
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 require (
 	github.com/cenkalti/backoff/v7 v7.0.1
